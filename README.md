@@ -1,6 +1,6 @@
 # 0029 · 开源裁判文书形式异常检测反馈工具
 
-> idea-tree #0029 节点的开源实现仓库：`0029-open-source-judgment-formal-error-feedback-agent`
+> idea-mortem #0029 节点的开源实现仓库：`0029-open-source-judgment-formal-error-feedback-agent`
 >
 > **本工具只输出"待核线索"，不做裁判结论认定。** 形式异常可检 ≠ 实质错判；
 > 无告警 ≠ 文书没有错误；任何使用须以法院正式文本为准并经人工核对。
